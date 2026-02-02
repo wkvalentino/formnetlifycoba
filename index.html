@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Form Netlify | Belajar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Form Kontak</h1>
+    <p>Contoh form Netlify untuk belajar</p>
+
+    <form
+      name="contact"
+      method="POST"
+      data-netlify="true"
+      action="/success.html"
+    >
+      <!-- WAJIB -->
+      <input type="hidden" name="form-name" value="contact">
+
+      <label>
+        Nama
+        <input type="text" name="nama" required />
+      </label>
+
+      <label>
+        Email
+        <input type="email" name="email" required />
+      </label>
+
+      <label>
+        Pesan
+        <textarea name="pesan" rows="4" required></textarea>
+      </label>
+
+      <button type="submit">Kirim</button>
+    </form>
+  </div>
+
+</body>
+</html>
